@@ -1,0 +1,8 @@
+{
+  "name": "futbol-iq-pro",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FUTBOL IQ PRO PWA and secure football-data.org proxy",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=20" }
+}
